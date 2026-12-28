@@ -51,10 +51,8 @@
 </ol>
 <figure class="narrow"><img src="img/docs-ai-model.webp" width="640" height="835" loading="lazy" alt="The list of AI models in Settings, each with its tier, the memory it needs and a Download button"><figcaption>The AI model list in Settings, Performance.</figcaption></figure>
 <p>After that, MyFlight starts LM Studio or Ollama and loads your model each time it starts. To stop that, turn off <b>Start the AI app</b> under <b>Settings</b>, <b>LLM</b>.</p>
-<h2 id="thinking">LM Studio: turn off thinking</h2>
-<p>Some models think before they answer, which is too slow for a radio. MyFlight tells you next to each model that does this. Open the model's settings in LM Studio and turn off <b>Enable Thinking</b>. With Ollama you don't need to do anything.</p>
 <h2 id="own">Use a model of your own</h2>
-<p>Under <b>Another model</b>, enter its name or a Hugging Face link, or press <b>Import a .gguf file</b>. Your file stays where it is. Be careful with very small models: in our tests, some of them made ATC act on things the pilot hadn't asked for.</p>
+<p>Under <b>Another model</b>, enter its name or a Hugging Face link, or press <b>Import a .gguf file</b>. Your file stays where it is. MyFlight tells every model to answer without thinking first, because that is too slow for a radio. A few models do it anyway, and MyFlight then tells you to choose another. Be careful with very small models: in our tests, some of them made ATC act on things the pilot hadn't asked for.</p>
 <h2 id="charts">The chart model</h2>
 <p>This second model is only for charts that are saved as pictures. You can fly without it. It runs in the same app as the model for ATC.</p>
 <nav class="turn" aria-label="More guides"><a href="talking-to-atc/"><small>Previous</small>Talking to ATC</a><a href="charts/"><small>Next</small>Charts</a></nav></article></div></section>
