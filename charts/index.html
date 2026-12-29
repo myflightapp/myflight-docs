@@ -39,7 +39,7 @@
 <h2 id="view">Look at a chart</h2>
 <p>Open <b>Charts</b> and choose the departure or arrival airport, then the kind of chart. The ones in your flight plan are marked. You can pin the charts you need, zoom, rotate and switch on night mode.</p>
 <h2 id="atc">How ATC uses charts</h2>
-<p>ATC takes your SID and STAR, with their level and speed limits, from the simulator. For some airports MyFlight can also read the published chart and use the limits printed on it.</p>
+<p>ATC takes your SID and STAR, with their level and speed limits, from the simulator. For some airports MyFlight can also read the published chart and use the limits printed on it. At American airports it uses the FAA's own data, which needs no ChartFox account.</p>
 <p class="note">Reading charts is still being prepared for the beta, so it may be off in your version. Viewing charts works either way.</p>
 <p>When it's on, it starts by itself after you load a flight plan and stops when you start the engines. It reads the SIDs of your departure airport and the STARs of your arrival airport. The <b>Charts</b> light turns green when there's nothing left to read.</p>
 <h2 id="countries">Which charts can be read</h2>
@@ -48,8 +48,11 @@
 <tr><td>Australia</td><td>Most of them</td></tr>
 <tr><td>United Kingdom</td><td>Yes, for RNAV SIDs and STARs</td></tr>
 <tr><td>Geneva</td><td>Yes, for STARs</td></tr>
-<tr><td>Elsewhere</td><td>Not yet</td></tr>
+<tr><td>United States</td><td>Not needed: SIDs, STARs and safe altitudes come from the FAA's data</td></tr>
+<tr><td>Elsewhere</td><td>Only some charts that write the route in words</td></tr>
 </table></div>
+<h2 id="ai">What "read by AI, same as MSFS" means</h2>
+<p>For other countries the AI model tries to read charts that write the route in words. MyFlight only accepts its reading when the simulator's data says the same, so ATC keeps using the simulator's data. Charts that are only a drawing can't be read.</p>
 <h2 id="msfs">What "MSFS data" means</h2>
 <p>MyFlight can't read that airport's charts, so ATC uses the simulator's own procedures. Nothing is wrong and you can fly as usual.</p>
 <p class="note">Charts in MyFlight are for flight simulation only. Never use them for real flying.</p>
