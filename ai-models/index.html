@@ -50,8 +50,15 @@
 <li>Press <b>Download</b> next to a model. It's used as soon as it has downloaded.</li>
 </ol>
 <figure class="narrow"><img src="img/docs-ai-model.webp" width="640" height="835" loading="lazy" alt="The list of AI models in Settings, each with its tier, the memory it needs and a Download button"><figcaption>The AI model list in Settings, Performance.</figcaption></figure>
-<p>After that, MyFlight starts LM Studio or Ollama and loads your model each time it starts. To stop that, turn off <b>Start the AI app</b> under <b>Settings</b>, <b>LLM</b>.</p>
-<p>When MyFlight stops, it closes LM Studio or Ollama again, so your graphics card has its memory back. It only does that if MyFlight started the app. If the app was open before, it stays open and only the models MyFlight loaded are unloaded. To leave it running, turn off <b>Close LM Studio or Ollama with MyFlight</b> under <b>Settings</b>, <b>Performance</b>.</p>
+<h2 id="start">Choose what starts with MyFlight</h2>
+<p><b>When MyFlight starts</b>, at the top of <b>Settings</b>, <b>Performance</b>, is where you choose the models you want every time. MyFlight opens LM Studio or Ollama for them, whichever they are in, and loads them.</p>
+<ul>
+<li><b>Model for ATC</b> lists every model on your PC, in both apps. If an app isn't running, start it under <b>AI model</b> to see its models.</li>
+<li><b>Model for charts</b> can be <b>None</b>. It has to be in the same app as the model for ATC.</li>
+<li><b>Start my AI models with MyFlight</b> is on unless you turn it off.</li>
+<li><b>Load the chart model at the start too</b> is off, because the model then uses memory for the whole flight. Without it, the chart model is loaded only when charts need it.</li>
+<li><b>Close LM Studio or Ollama with MyFlight</b> gives your graphics card its memory back when MyFlight stops. It only closes an app that MyFlight started. If the app was open before, it stays open and only the models MyFlight loaded are unloaded.</li>
+</ul>
 <h2 id="own">Use a model of your own</h2>
 <p>Under <b>Another model</b>, enter its name or a Hugging Face link, or press <b>Import a .gguf file</b>. Your file stays where it is. MyFlight tells every model to answer without thinking first, because that is too slow for a radio. A few models do it anyway, and MyFlight then tells you to choose another. Be careful with very small models: in our tests, some of them made ATC act on things the pilot hadn't asked for.</p>
 <h2 id="charts">The chart model</h2>
