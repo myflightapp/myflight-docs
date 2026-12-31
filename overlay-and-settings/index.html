@@ -19,7 +19,7 @@
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" href="img/icon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="site.css?8e28a21a">
+<link rel="stylesheet" href="site.css?246f4762">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -27,7 +27,7 @@
 <nav aria-label="Main"><a href="https://myflight.fly/flights/" data-nav="flights">My flights</a><a href="./" aria-current="page">Guides</a><a href="https://myflight.fly/help/" data-nav="help">Help</a><a href="https://myflight.fly/forum/" data-nav="forum">Forum</a></nav>
 </div></header>
 <main>
-<section class="docs"><div class="wrap"><details class="menu" open><summary>Guides</summary><nav aria-label="Guides"><a href="./">All guides</a><a href="getting-started/">Getting started</a><a href="first-flight/">Your first flight</a><a href="talking-to-atc/">Talking to ATC</a><a href="ai-models/">AI models</a><a href="charts/">Charts</a><a href="live-traffic/">Live traffic</a><a href="overlay-and-settings/" aria-current="page">Overlay and settings</a></nav></details><article><h1>Overlay and settings</h1>
+<section class="docs"><div class="wrap"><details class="menu" open><summary>Guides</summary><nav aria-label="Guides"><a href="./">All guides</a><a href="getting-started/">Getting started</a><a href="first-flight/">Your first flight</a><a href="talking-to-atc/">Talking to ATC</a><a href="ai-models/">AI models</a><a href="charts/">Charts</a><a href="live-traffic/">Live traffic</a><a href="overlay-and-settings/" aria-current="page">Overlay and settings</a><a href="report-a-problem/">Report a problem</a></nav></details><article><h1>Overlay and settings</h1>
 <p class="lead">Keep ATC in view while you fly.</p>
 <h2 id="overlay">The overlay</h2>
 <p>The overlay sits on top of the simulator and comes in two sizes. The small one shows the frequency, your callsign, the stage of the flight, how far along your route you are, your next waypoint with its restriction, the level you are cleared to and the last call. Make it taller to read a whole ATIS. If you make it lower, the progress bar goes first, then the level. At its lowest it is a slim bar with only the frequency, the controller's name, the status and your callsign. The green dot means everything works: hold the mouse over it for the words, or make the overlay wider to see <b>All OK</b>. The large one adds your next waypoint, the conversation and the request buttons.</p>
@@ -38,26 +38,29 @@
 </table></div>
 <p>If another program already uses the lock keys, MyFlight picks different ones and shows you which.</p>
 <p>When it's locked, clicks go through to the simulator. If you can't move or click it, unlock it with the keys above, or open <b>View</b> in the MyFlight window and choose <b>Unlock overlay</b>.</p>
+<p>When you move the mouse over the overlay or the MyFlight window, that window comes to the front, so that scrolling it doesn't zoom the simulator. The simulator hears no keys while the mouse is there. Your talk key and MyFlight's own shortcuts keep working. Move the mouse away and the simulator has its keys again. To switch this off, turn off <b>Scrolling over the overlay</b> in <b>Settings</b>, <b>General</b>, and restart MyFlight.</p>
 <h2 id="settings">Where to find a setting</h2>
 <div class="scroll"><table>
 <tr><th>You want to</th><th>Go to</th></tr>
-<tr><td>Change the microphone or headset</td><td>Settings, Audio</td></tr>
-<tr><td>Change the talk key</td><td>Settings, Voice</td></tr>
+<tr><td>Change the microphone or headset</td><td>Settings, Microphone and radio</td></tr>
+<tr><td>Change the talk key</td><td>Settings, Microphone and radio</td></tr>
 <tr><td>Give a controller another voice</td><td>Settings, Voices</td></tr>
 <tr><td>Make MyFlight lighter on your PC</td><td>Settings, Performance</td></tr>
-<tr><td>Change the AI model</td><td>Settings, Performance</td></tr>
-<tr><td>Set your SimBrief name</td><td>Settings, SimBrief</td></tr>
+<tr><td>Change the AI model</td><td>Settings, AI model</td></tr>
+<tr><td>Set your SimBrief name</td><td>Settings, Flight plan and charts</td></tr>
+<tr><td>Add a key for another service</td><td>Settings, Services and keys</td></tr>
 <tr><td>Change the live aircraft</td><td>Traffic, Settings</td></tr>
 <tr><td>Sign in to ChartFox</td><td>Account</td></tr>
 </table></div>
+<p>Not there? Type a word into <b>Find a setting</b>, at the top of the list. It looks through every section and the Traffic page. <b>Advanced</b> is for fine-tuning: its defaults suit almost everybody.</p>
 <h2 id="performance">Performance presets</h2>
 <p><b>Low</b>, <b>Medium</b>, <b>High</b> and <b>Ultra</b> set several things at once: how well MyFlight understands your voice, how much other radio you hear, how many gates are filled and how detailed the map is. High is the normal one. If your PC struggles, go down one step.</p>
-<p>The AI model isn't part of the preset. You choose it separately, on the same page.</p>
+<p>The AI model isn't part of the preset. You choose it separately, under <b>AI model</b>.</p>
 <h2 id="restart">Settings that need a restart</h2>
 <p>These are marked <b>Applies on restart</b>. Save, then close and start MyFlight again.</p>
-<nav class="turn" aria-label="More guides"><a href="live-traffic/"><small>Previous</small>Live traffic</a></nav></article></div></section>
+<nav class="turn" aria-label="More guides"><a href="live-traffic/"><small>Previous</small>Live traffic</a><a href="report-a-problem/"><small>Next</small>Report a problem</a></nav></article></div></section>
 </main>
-<footer class="foot"><div class="wrap"><span style="margin-right:auto">For flight simulation only. Not affiliated with Microsoft or Asobo Studio.</span><a href="./">Guides</a><a href="https://myflight.fly/help/#faq">Questions</a><a href="https://myflight.fly/help/#trouble">Troubleshooting</a><a href="https://myflight.fly/forum/">Forum</a><a href="https://myflight.fly/help/#contact">Contact us</a><a href="https://myflight.fly/privacy/">Privacy</a><a href="https://myflight.fly/terms/">Terms</a></div></footer>
-<script src="docs.js?8e28a21a"></script>
+<footer class="foot"><div class="wrap"><span style="margin-right:auto">For flight simulation only. Not affiliated with Microsoft or Asobo Studio.</span><a href="./">Guides</a><a href="https://myflight.fly/help/#faq">Questions</a><a href="https://myflight.fly/help/#trouble">Troubleshooting</a><a href="https://myflight.fly/forum/">Forum</a><a href="https://myflight.fly/reports/">My reports</a><a href="https://myflight.fly/help/#contact">Contact us</a><a href="https://myflight.fly/privacy/">Privacy</a><a href="https://myflight.fly/terms/">Terms</a></div></footer>
+<script src="docs.js?246f4762"></script>
 </body>
 </html>

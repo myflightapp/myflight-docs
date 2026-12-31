@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="/">
 <title>Getting started | MyFlight</title>
-<meta name="description" content="What your PC needs for MyFlight, how to choose the AI model and microphone, and what the lights in the top bar mean.">
+<meta name="description" content="What your PC needs for MyFlight, how the setup helps you with the AI model and your microphone, and what the lights in the top bar mean.">
 <link rel="canonical" href="https://docs.myflight.fly/getting-started/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MyFlight">
 <meta property="og:title" content="Getting started | MyFlight">
-<meta property="og:description" content="What your PC needs for MyFlight, how to choose the AI model and microphone, and what the lights in the top bar mean.">
+<meta property="og:description" content="What your PC needs for MyFlight, how the setup helps you with the AI model and your microphone, and what the lights in the top bar mean.">
 <meta property="og:url" content="https://docs.myflight.fly/getting-started/">
 <meta property="og:image" content="https://myflight.fly/img/share.jpg">
 <meta property="og:image:width" content="1200">
@@ -19,7 +19,7 @@
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" href="img/icon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="site.css?8e28a21a">
+<link rel="stylesheet" href="site.css?246f4762">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -27,9 +27,9 @@
 <nav aria-label="Main"><a href="https://myflight.fly/flights/" data-nav="flights">My flights</a><a href="./" aria-current="page">Guides</a><a href="https://myflight.fly/help/" data-nav="help">Help</a><a href="https://myflight.fly/forum/" data-nav="forum">Forum</a></nav>
 </div></header>
 <main>
-<section class="docs"><div class="wrap"><details class="menu" open><summary>Guides</summary><nav aria-label="Guides"><a href="./">All guides</a><a href="getting-started/" aria-current="page">Getting started</a><a href="first-flight/">Your first flight</a><a href="talking-to-atc/">Talking to ATC</a><a href="ai-models/">AI models</a><a href="charts/">Charts</a><a href="live-traffic/">Live traffic</a><a href="overlay-and-settings/">Overlay and settings</a></nav></details><article><h1>Getting started</h1>
+<section class="docs"><div class="wrap"><details class="menu" open><summary>Guides</summary><nav aria-label="Guides"><a href="./">All guides</a><a href="getting-started/" aria-current="page">Getting started</a><a href="first-flight/">Your first flight</a><a href="talking-to-atc/">Talking to ATC</a><a href="ai-models/">AI models</a><a href="charts/">Charts</a><a href="live-traffic/">Live traffic</a><a href="overlay-and-settings/">Overlay and settings</a><a href="report-a-problem/">Report a problem</a></nav></details><article><h1>Getting started</h1>
 <p class="lead">Do this once, before your first flight.</p>
-<p class="note">The beta isn't open yet. The download and install steps will be added here when it is.</p>
+<p class="note">The beta isn't open yet. There is no download so far: the steps under "Install MyFlight" are for when it is.</p>
 <h2 id="need">What you need</h2>
 <ul>
 <li>Windows 10 or 11, with Microsoft Flight Simulator 2020 or 2024. Xbox isn't supported.</li>
@@ -42,21 +42,35 @@
 <li>A ChartFox account, to see charts.</li>
 <li>The FSLTL base models, to see live aircraft.</li>
 </ul>
-<h2 id="model">1. Choose an AI model</h2>
+<h2 id="install">1. Install MyFlight</h2>
+<p class="note">Not published yet.</p>
 <ol>
-<li>Open <b>Settings</b>, <b>Performance</b>, <b>AI model</b>.</li>
-<li>Choose <b>LM Studio</b> or <b>Ollama</b>. If it isn't on your PC, press <b>Install</b>.</li>
-<li>Press <b>Download</b> next to a model. It's used as soon as it has downloaded.</li>
+<li>Download <b>MyFlight-Setup</b> from the Download page of this website.</li>
+<li>The setup isn't signed yet, so Windows says "Windows protected your PC". Compare the file's SHA-256 with the one on the Download page, which also says how. Then press <b>More info</b> and <b>Run anyway</b>.</li>
+<li>Read the licence and follow the setup. It installs MyFlight for you only and needs no administrator.</li>
+<li>Leave <b>Start MyFlight</b> ticked at the end.</li>
 </ol>
-<p>Not sure which one? Read <a href="ai-models/">AI models</a>.</p>
-<h2 id="audio">2. Set your microphone and headset</h2>
+<p>To update later, close MyFlight and run the new setup. Your settings stay. MyFlight tells you when a new version is out.</p>
+<p>To remove it, open the Windows <b>Settings</b>, <b>Apps</b>, <b>Installed apps</b>. You're asked whether your settings, sign-ins, logs and voice files go too. LM Studio, Ollama and your AI models always stay.</p>
+<h2 id="setup">2. Go through the setup</h2>
+<p>At its first start, MyFlight shows six short steps. You can skip each one, and close MyFlight in between: it goes on at the same step. If your PC already has everything, you only see the last page.</p>
 <ol>
-<li>Open <b>Settings</b>, <b>Audio</b>.</li>
-<li>Choose your microphone, and where you want to hear ATC.</li>
+<li><b>Your PC</b>: whether it's strong enough. MSFS and a local AI model together need 16 GB of memory at least. Too little is a warning only.</li>
+<li id="model"><b>AI model</b>: choose <b>LM Studio</b> or <b>Ollama</b>. If it isn't on your PC, press <b>Install</b>. Then press <b>Download</b> next to the suggested model. You can go on while it downloads. Not sure? Read <a href="ai-models/">AI models</a>.</li>
+<li id="audio"><b>Voice</b>: press <b>Download</b> for the voice files (about 840 MB, one time). Choose your microphone and headset. You talk by holding the <kbd>`</kbd> key, to the left of <kbd>1</kbd>. Press <b>Change</b> to use another one. Then hold it and say something: the page shows what MyFlight heard.</li>
+<li><b>Simulator</b>: see <a href="./#sdk">the MSFS SDK</a> below.</li>
+<li id="simbrief"><b>Accounts</b>: all optional. Enter your SimBrief username or Pilot ID to import flight plans. Skip this if you load <span class="mono">.pln</span> files instead.</li>
+<li><b>Ready</b>: what works, and what doesn't. <b>Fix</b> takes you to the right step. Press <b>Start MyFlight</b>.</li>
 </ol>
-<p>You talk by holding the <kbd>`</kbd> key, to the left of <kbd>1</kbd>. You can change it under <b>Settings</b>, <b>Voice</b>. A new key works after you restart MyFlight.</p>
-<h2 id="simbrief">3. Add your SimBrief name</h2>
-<p>Open <b>Settings</b>, <b>SimBrief</b>, and enter your username or Pilot ID. Skip this if you load <span class="mono">.pln</span> files instead.</p>
+<p>To see the steps again, press <b>Run setup again</b> in <b>Settings</b>, <b>General</b>. To only look at the checks, press <b>Check my setup</b> in <b>Account</b>, <b>About</b>.</p>
+<h2 id="sdk">3. Install the MSFS SDK</h2>
+<p>Without it, there are no taxi routes, SIDs or STARs. It's free and comes from Microsoft.</p>
+<ol>
+<li>In MSFS, open <b>Options</b>, <b>General</b>, <b>Developers</b> and turn on <b>Developer Mode</b>.</li>
+<li>In the bar at the top, open <b>Help</b> and choose the <b>SDK Installer</b>. Run what it downloads.</li>
+<li>Back in the setup, press <b>Check again</b>. If it isn't found, press <b>Choose file</b> and choose the SDK's <span class="mono">SimConnect.dll</span>.</li>
+</ol>
+<p>To see live aircraft, also install <b>FSLTL Base Models</b>. MyFlight adds the aircraft itself, so don't run FSLTL's own injector at the same time: you'd see every aircraft twice.</p>
 <h2 id="lights">4. Check the lights</h2>
 <p>The lights in the top bar show what's ready. Rest the mouse on one to see why it isn't green.</p>
 <div class="scroll"><table>
@@ -73,7 +87,7 @@
 <p>You can fly without Traffic and Charts.</p>
 <nav class="turn" aria-label="More guides"><a href="first-flight/"><small>Next</small>Your first flight</a></nav></article></div></section>
 </main>
-<footer class="foot"><div class="wrap"><span style="margin-right:auto">For flight simulation only. Not affiliated with Microsoft or Asobo Studio.</span><a href="./">Guides</a><a href="https://myflight.fly/help/#faq">Questions</a><a href="https://myflight.fly/help/#trouble">Troubleshooting</a><a href="https://myflight.fly/forum/">Forum</a><a href="https://myflight.fly/help/#contact">Contact us</a><a href="https://myflight.fly/privacy/">Privacy</a><a href="https://myflight.fly/terms/">Terms</a></div></footer>
-<script src="docs.js?8e28a21a"></script>
+<footer class="foot"><div class="wrap"><span style="margin-right:auto">For flight simulation only. Not affiliated with Microsoft or Asobo Studio.</span><a href="./">Guides</a><a href="https://myflight.fly/help/#faq">Questions</a><a href="https://myflight.fly/help/#trouble">Troubleshooting</a><a href="https://myflight.fly/forum/">Forum</a><a href="https://myflight.fly/reports/">My reports</a><a href="https://myflight.fly/help/#contact">Contact us</a><a href="https://myflight.fly/privacy/">Privacy</a><a href="https://myflight.fly/terms/">Terms</a></div></footer>
+<script src="docs.js?246f4762"></script>
 </body>
 </html>
